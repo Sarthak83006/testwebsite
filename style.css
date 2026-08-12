@@ -1,0 +1,432 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:poppins;
+}
+h1{
+    margin-block-start: 0px;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: #dfff40;
+}
+#navbar{
+    height: 115px;
+    width: 100%;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+
+.options{
+    width: 50%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+a{
+    text-decoration: none;
+    font-size: 20px;
+    color: grey;
+}
+.logo{
+    font-size: 50px;
+    font-weight: 700;
+    padding-left: 100px;
+}
+
+section{
+    padding: 0px 100px 100px 60px;
+}
+
+#maindot{
+    display: flex;
+    margin-bottom: 0px;
+}
+section .dots{
+background: #0c0a0a;
+border-radius: 50%;
+margin-left: 10px;
+    height: 30px;
+    width: 30px;
+}
+    
+section .herotext1{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    /* background: red; */
+    
+    
+}
+.herotext1 h1{
+    font-size: 200px;
+    line-height: 200px;
+    text-transform: uppercase;
+    font-weight: 900;
+}
+
+.herotext1 .video{
+    height: 100px;
+    margin-top: 40px;
+    width: 350px;
+    border-radius: 100px;
+    background-color: black;
+    background-image: url(https://images.unsplash.com/photo-1731591664068-870d291ff6fb?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDM5fENEd3V3WEpBYkV3fHxlbnwwfHx8fHw%3D);
+    background-size: cover;
+    background-position: center;
+}
+.video .play{
+    margin: 8px 10px;
+    height: 85px;
+    width: 85px;
+    border-radius: 50%;
+    background-color: #0b0b0b;
+    border: 2px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.play i {
+    color: white;
+    font-size: 30px;
+}
+section .herotext2{
+    display: flex;
+    align-items: flex-start;
+    gap: 200px;
+    /* background: red; */
+    
+}
+.herotext2 h1{
+    font-size: 200px;
+    line-height: 200px;
+    text-transform: uppercase;
+    font-weight: 900;
+}
+
+.herotext2 p{
+    height: 100px;
+    font-weight: 400;
+    color: rgb(71, 69, 69);
+    margin-top: 40px;
+    width: 500px;
+    border-radius: 100px;
+    font-size: 24px;
+}
+
+
+section .buttons{
+    width: 30%;
+    display: flex;
+    gap: 30px;
+}
+.buttons button{
+    font-size: 15px;
+    border-radius: 50px;
+    height: 50px;
+    width: 200px;
+    background-color: #dfff40;
+    border: 2px solid black;
+
+}
+.image{
+    background-color: chocolate;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    height:900px;
+    width: 90%;
+    margin-left: 5%;
+    background: url(https://plus.unsplash.com/premium_photo-1700165319849-19f5f7ab8ba7?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.image #arrow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: #0b0b0b;
+    color: aliceblue;
+    font-size: 150px;
+    position: absolute;
+    top: -8%;
+    right: 5%;
+    border: 8px solid #7b7b7b;
+}
+
+/* ===============================
+   SMOOTH PAGE
+================================ */
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* ===============================
+   NAV LINK HOVER
+================================ */
+
+.options a {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.options a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: black;
+    transition: width 0.3s ease;
+}
+
+.options a:hover {
+    color: black;
+}
+
+.options a:hover::after,
+.options a.active::after {
+    width: 100%;
+}
+
+
+/* ===============================
+   PLAY BUTTON
+================================ */
+
+.video .play {
+    cursor: pointer;
+    transition:
+        transform 0.4s ease,
+        background-color 0.3s ease;
+}
+
+.video .play:hover {
+    transform: scale(1.08);
+}
+
+.video .play.playing {
+    transform: rotate(360deg);
+}
+
+
+/* ===============================
+   BUTTONS
+================================ */
+
+.buttons button {
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.buttons button:hover {
+    background-color: black;
+    color: #dfff40;
+
+    box-shadow: 5px 5px 0px #ffffff;
+}
+
+
+/* ===============================
+   IMAGE
+================================ */
+
+.image {
+    transition:
+        transform 0.6s ease,
+        background-position 0.3s ease;
+}
+
+
+/* ===============================
+   ARROW
+================================ */
+
+.image #arrow {
+    cursor: pointer;
+
+    transition:
+        transform 0.5s cubic-bezier(.16,1,.3,1),
+        background-color 0.3s ease;
+}
+
+.image #arrow:hover {
+    background-color: #dfff40;
+    color: black;
+}
+
+
+/* ===============================
+   CUSTOM CURSOR
+================================ */
+
+.cursor {
+    position: fixed;
+
+    width: 18px;
+    height: 18px;
+
+    background: black;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    z-index: 9999;
+
+    transform: translate(-50%, -50%);
+
+    transition:
+        width 0.2s ease,
+        height 0.2s ease,
+        background-color 0.2s ease;
+
+    mix-blend-mode: difference;
+}
+
+.cursor-big {
+    width: 55px;
+    height: 55px;
+}
+
+
+/* ===============================
+   MOBILE
+================================ */
+
+@media (max-width: 900px) {
+
+    #navbar {
+        height: 90px;
+        padding: 0 25px;
+    }
+
+    .logo {
+        padding-left: 0;
+        font-size: 32px;
+    }
+
+    .options {
+        width: 55%;
+    }
+
+    .options a {
+        font-size: 14px;
+    }
+
+    section {
+        padding: 20px 25px 60px;
+    }
+
+    section .herotext1,
+    section .herotext2 {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .herotext1 h1,
+    .herotext2 h1 {
+        font-size: 100px !important;
+        line-height: 90px !important;
+    }
+
+    .herotext1 .video {
+        width: 280px;
+        height: 80px;
+        margin-top: 10px;
+    }
+
+    .video .play {
+        width: 65px;
+        height: 65px;
+    }
+
+    .herotext2 p {
+        width: 100%;
+        height: auto;
+        font-size: 18px;
+        margin-top: 0;
+    }
+
+    section .buttons {
+        width: 100%;
+        flex-wrap: wrap;
+        margin-top: 30px;
+    }
+
+    .buttons button {
+        width: 180px;
+    }
+
+    .image {
+        width: 90%;
+        height: 500px;
+    }
+
+    .image #arrow {
+        width: 120px;
+        height: 120px;
+        font-size: 80px;
+    }
+
+    .cursor {
+        display: none;
+    }
+}
+
+
+/* ===============================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 600px) {
+
+    .options {
+        display: none;
+    }
+
+    .logo {
+        font-size: 30px;
+    }
+
+    .herotext1 h1,
+    .herotext2 h1 {
+        font-size: 65px !important;
+        line-height: 65px !important;
+    }
+
+    .herotext1 .video {
+        width: 230px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .buttons button {
+        width: 100%;
+    }
+
+    .image {
+        height: 400px;
+        width: 90%;
+        margin-left: 5%;
+    }
+}
